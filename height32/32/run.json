@@ -1,0 +1,56 @@
+{
+  "binaries": {
+    "repeat32": "e42e26aeb1c566eb95efc9f1dc56f48390257a75718ccf605b78a399ce58ef7f",
+    "route": "789a6faf34023f6b71c93bc87084b05bc09485cc91ddd3ea9d39f18af9c67302",
+    "small": "b4cc2e11e6ce2d6801d58b0a23e5d270c179372e3756d3b36e90aaefbc1fe3f7",
+    "split": "0681578779be5c7e02b7696d76e81834980a3ded0613a01db0b065bd87d594c0"
+  },
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "controls": {
+    "route": 1,
+    "small": 0
+  },
+  "files": {
+    "part0.json": "bf82893a782e60207411123067d1cfbd85b3922e0af6b79ce24309232d44f2f9",
+    "part0.log": "f91deef35ed2242eaa23f3caf0f125da229ffb30cddd8ac21875a4b926d7db7f",
+    "part1.json": "338ad6811384d2ba6a65c77ba8baa0f3afde3f8b18d83ac6c35dcab29d63fdda",
+    "part1.log": "681aed6aefcd5e5ff4d7ae81c10a0c01e3d4e3d237b606069fa59fbb67bcca80",
+    "part3.json": "73cb90880b29a9ac348147c8fa73d933097b7ef227a84e3fa3906accae9c07e8",
+    "part3.log": "1c272c6ef14f1c45f25423f0a276c96eab34abdec9e3b0128214a954c0d3d5cd",
+    "part4.json": "5effef39a515ed311c11c6974ff629721880a675e091ade81517b23f955981a5",
+    "part4.log": "dfb68f7c111690fcd990b6bdc5a152f1b6f5b34fcb8cdeeeffc83b0d83c11c23",
+    "part5.json": "d8d9fc19b589a586760a6b7c9c2abea6414097d8244c4701aa0dfdba9cc2ef98",
+    "part5.log": "6fc2b3762cbdae4269f0f52a94f66dab4c5435e5b0d3654b155ca84f85f24c6c",
+    "part6.json": "70feaec356aaf9621f14aa6d29fd46562f48db9bc7211e83a374f90b83005e78",
+    "part6.log": "2f94f2c4ca95a2187de01b51d6c4ced19ee387d76eeb9fb5413a4e837fed1941",
+    "part7.json": "22ef201cd1a55148666da0ff6e608b0f41a9d421e122ef46a7fd3e270be13f90",
+    "part7.log": "6d085d8bad4992aa7024af1099a8e462feca5aed1a26947ce4178bd4b4f9ccbf",
+    "route.log": "094464e7cbdd0e8c941563084c472f8c000265996fb6e7608e82eeab6fdde70b",
+    "small.log": "1c6a902a4e612e1d7e26af0bfca0af6afa7b678cddc03adbf2da74d4baff4bd2",
+    "sub0.json": "220d58b45dff658639862e49a0662e1c3d6fa1fc6010df4961e08834442a0c14",
+    "sub0.log": "2a5b251e447331f357bb3b588344e7fdbf9deacf594a27ef700918d2caef75ee",
+    "sub1.json": "7fa94c3a9e5f34cbd0223ccb01b7a9adecdfa841330134a87189ed6062ebad1a",
+    "sub1.log": "373c39edccca8c056b97dee38771637a70f1cb78e926fa42fccbbbea0f36623f",
+    "sub2.json": "f49ff255af381506f9742d6b845df0ee4f1821e3da1138199f2c88ef25980f9f",
+    "sub2.log": "fc0794fa34b166375c6e11934801891f3c43aec015f5ed504569ac5716e9dfca",
+    "sub3.json": "df4f360b354be60f40b38e9aa0a4afa685f42ae2e1c28c5467d4209851e0e72a",
+    "sub3.log": "3e62384fa4731b49a4c7c7810565ba5dc2cdc5f896a474dc7f6210c0dbee91eb"
+  },
+  "flags": [
+    "-O3",
+    "-std=c++17",
+    "-fsanitize=undefined",
+    "-fno-sanitize-recover=undefined"
+  ],
+  "height": 100000000000000000000000000000000,
+  "provenance": "Seven individual successes from drive.unit and four from run_split.py. Each exit status is recorded separately. The superseded unsplit part 2 was stopped. The enclosing eight-part launcher therefore returned an error. No partial work was used. The binaries matched a fresh build byte for byte and both positive controls were rerun.",
+  "sources": {
+    "audit.py": "b7a1cdba4584f72cde2203d68150a2cf605979cd98a4a1817a814e00af598c65",
+    "drive.py": "c7b2c7d9a90f6fb19ad5d0160102bfc2b27fd2e2a0855e03a751a4985a93012b",
+    "generate.py": "a5a02ff240b017f06e3259c912bb3665b92c6f0240d8f1991fc37328bf52c80a",
+    "repeat32.cpp": "33f4dfc0d4884b697e87def00435157dc404f6e1dff3ec8a3249f2fa6980527d",
+    "route.cpp": "7d9f484d8067af1b969c27d5733b455be72976b601f9ebf69bd7eb9aabe6e422",
+    "run_split.py": "52a1ebba4b37f99c67823171f0492f7f72dc94825a398946db481a7036d64e12",
+    "small.cpp": "e54e1808be8c41caff67699c7db71780f8918cf70b8e184f06f0dcf5b9f1fa11"
+  }
+}

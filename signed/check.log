@@ -1,0 +1,13 @@
+105 192 48 21 covered 27 69
+315 624 156 150 covered 6 306
+1155 2304 576 550 covered 26 1126
+1365 2688 672 648 covered 24 1320
+17745 35136 8784 8450 covered 334 17234
+Numerical constants passed
+Both ordered-list bounds and charges passed
+Pair and triple bounds passed
+Loss bounds and prime count passed
+Gap example 35595 659 35541 35550
+First scales [1, 631, 641, 643] radius 269732
+n 50659436018070613722555 removed 2221 H 22809291318356872455 terms 168 excess 17023008579226432650
+Coefficients in increasing divisor order 303 8 32 6 6 222 306 6 6 6 6 6 6 6 6 6 6 6 6 6 6 120 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 105 306 6 6 6 6 6 6 6 6 6 6 6 6 6 206 306 6 6 6 6 6 27 235

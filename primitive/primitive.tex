@@ -1,0 +1,319 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=1.03in,right=1.03in,top=1.02in,bottom=1.0in]{geometry}
+\usepackage{amsmath}
+\usepackage{amssymb,amsthm,xcolor}
+\DeclareFontShape{OMX}{cmex}{m}{n}{<-> cmex10}{}
+\definecolor{accent}{HTML}{12544E}
+\definecolor{ink}{HTML}{152121}
+\definecolor{weak}{HTML}{506362}
+\usepackage[hypertexnames=false,colorlinks=true,linkcolor=accent,urlcolor=accent,citecolor=accent,
+pdftitle={Infinitely many primitive weird numbers}]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.6pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{1em}
+\raggedbottom
+\newcommand{\parttitle}[2]{\par{\sffamily\bfseries\color{accent}\fontsize{18}{21}\selectfont #1\enspace #2\par}\nobreak\vspace{2pt}}
+\newcommand{\lead}[1]{\par\smallskip{\color{accent}\bfseries #1}\enspace\ignorespaces}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\conj}[1]{\overline{#1}}
+\newcommand{\wh}[1]{\widehat{#1}}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\ind}{\mathrm{1}}
+\newcommand{\phase}{\mathrm e}
+\newcommand{\lx}{\log X}
+\newcommand{\co}[1]{{\color{accent}#1}}
+\linespread{1.105}
+\begin{document}
+\color{ink}
+\setlength{\abovedisplayskip}{6pt plus 1pt minus 1pt}
+\setlength{\belowdisplayskip}{6pt plus 1pt minus 1pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{4pt}
+{\sffamily\bfseries\fontsize{23}{27}\selectfont Infinitely many primitive weird numbers\par}
+\smallskip
+A positive integer is \emph{weird} if its proper divisors sum to more than the integer, yet no subset sums to the integer itself. It is \emph{primitive weird} if it is weird and no proper divisor is weird. Benkoski and Erd\H os asked whether there are infinitely many such numbers \cite{BE}. Melfi obtained infinitude under a hypothesis on consecutive primes \cite{M}. We give an unconditional argument.
+
+\lead{Theorem.} Write $\sigma(m)=\sum_{d\mid m}d$. For every sufficiently large $m$ with $\sigma(m)=2m-1$, there are at least $c\,m/\log m$ pairs of primes $q<r$ for which $mqr$ is weird and every proper divisor is deficient. Here $c>0$ is absolute.
+
+Since $\sigma(2^k)=2^{k+1}-1$, this gives primitive weird numbers $2^kqr$ for \emph{each} sufficiently large $k$. The primes are odd, so different $k$ give distinct numbers. This answers \href{https://www.erdosproblems.com/470}{Erd\H os 470(ii)}. An odd $m>1$ with this divisor sum is not known. The argument leaves part (i) open.
+
+\parttitle{1}{A gap between two possible sums}
+We use the two-prime case of the criterion of Amato, Hasler, Melfi and Parton \cite[Theorem 3.1]{A}. Put $S=\sigma(m)=2m-1$ with $m>1$. For primes $S<q<r$, the excess of $n=mqr$ is
+\[
+ E=\sigma(n)-2n=S(1+q+r)-qr.
+\]
+The proper divisors total $n+E$. A subset sums to $n$ exactly when its complement sums to $E$. It suffices to find an integer $j\ge0$ such that
+\begin{equation}
+                 rj+S<E<q(j+1)<qr.                         \tag{1}
+\end{equation}
+Indeed, no multiple of $qr$ fits. All remaining sums have the form $qx+ry+z$ with $x,y,z$ nonnegative integers and $z\le S$. When $x+y\le j$ this is at most $rj+S$. Otherwise it is at least $q(j+1)$. For $m=2$, $q=5$, $r=7$, $j=0$ this is the familiar gap $3<4<5$ for $70$.
+
+Primitivity follows already from $S<q<r$. If $\ell^b$ exactly divides $n$ with $\ell$ prime, the ratio $\sigma(n)/n$ is multiplied by $1-1/\sigma(\ell^b)$ on division by $\ell$. The largest factor occurs for $\ell=r$, since each old $\sigma(\ell^b)\le S$. Even then $\sigma(mq)-2mq=S-q<0$. The ratio can only decrease further on passing to any smaller divisor.
+
+\lead{Strategy.} Slide two short intervals together on opposite sides of $2S$, keeping (1) true. A few positions might leave one interval empty. We prove that enough positions put primes in both intervals by averaging near \emph{each prescribed} $2S$, with no averaging over $m$.
+
+\newpage
+\parttitle{2}{Choosing both primes at once}
+Put $X=2S$ and, for $0<\delta<10^{-3}$, set
+\[
+ A=X^{2/3-\delta},\qquad H=X/A,\qquad W=A/H,\qquad L=\log X.
+\]
+We will use the following estimate, proved in Sections 3 to 10.
+
+\lead{Local estimate.} Fix $\rho,C,\eta>0$. There is a $\delta_0>0$ such that, for each fixed $0<\delta<\delta_0$ and all sufficiently large $X$, all but a set of measure at most $\eta A$ of the real centers $y\in[X-CA,X+CA]$ have $\gg_{\rho} H/L$ primes in $[y-\rho H,y+\rho H]$. The estimate is uniform on any fixed closed subinterval of $(0,\delta_0)$.
+
+To see how the intervals move, write $q=X-a$ and $r=X+a+2c$. Then
+\[
+                    E-S=a^2-2c(S-a).
+\]
+For fixed $a$, increasing $c$ by one lowers $E$ by nearly $q$. Thus the fractional part of $a^2/(2(S-a))$ controls where $E$ lands between successive multiples of $q$. We keep that fraction near a quarter and move $c$ slightly below the value giving $E=S$.
+
+Take $\rho=10^{-5}$, $C=4$ and $\eta=10^{-3}$. Write $J_0=S/A=H/2$ and
+\[
+ F(t)=\frac{t^2}{2(S-t)},\qquad
+ q_0=X-t,\qquad r_0=X+t+2F(t)-\frac{3}{80}J_0 .
+\]
+Restrict $1.2A\le t\le1.8A$ to $.23\le\{F(t)\}\le.27$. This set has measure $(.024+o(1))A$. Indeed $F'\asymp A/S$ and $F''=O(1/S)$, so across a full unit of phase the derivative changes by a relative $O(S/A^2)=o(1)$. The two incomplete periods cost $O(S/A)=o(A)$. Both centers lie within $4A$ of $X$, and the absolute values of the two derivatives are at least one. Thus both centers are good on a set of measure $\gg A$.
+
+Choose any primes $q,r$ within $\rho H$ of these centers. They satisfy $S<q<r$. Put
+\[
+ a=X-q,\quad c=(r-X-a)/2\in\Z,\quad f=\{F(a)\},\quad T=F(a)-c .
+\]
+We have $A\le a\le2A$, $.20\le f\le.30$ and $J_0/80\le T\le J_0/40$. In fact $|a-t|\le\rho H$, $F'\le3A/S$ here and $|c-F(t)+3J_0/160|\le\rho H$. The phase changes by at most $6\rho$, so it does not wrap around an integer. Take $j=\lfloor F(a)\rfloor-c=T-f>0$. Direct expansion gives
+\[
+ E=S+2(S-a)T=qj+S+u,\qquad u=qf-aT .
+\]
+Now $(.35-o(1))S\le u\le.6S$, $(r-q)j\le5AJ_0/40=S/8$, and $q-S\sim S$. These imply (1), since also $j+1=o(r)$.
+
+Each good $t$ supplies $\gg H^2/L^2$ pairs. A fixed pair occurs on a set of measure at most $2\rho H$ by the first center. Integration gives $\gg AH/L^2=X/L^2$ distinct pairs at this scale. Choose $\gg L$ scales separated by factors of four with $\delta\in[\delta_0/3,2\delta_0/3]$. Their intervals $[A,2A]$ for $a$ are disjoint. This proves the theorem from the local estimate.
+
+\newpage
+\parttitle{3}{Elementary sieve estimates}
+Call an integer $z$-rough if no prime below $z$ divides it, and write $R_z(n)$ for its indicator. In particular $R_z(1)=1$. We use the same elementary sieve twice, first to compare two prime weights and later to separate the large variables in a convolution.
+
+For $z\ge2$ put $V(z)=\prod_{p<z}(1-1/p)$ over primes. Then $V(z)\asymp1/\log z$. The inverse product majorizes $\sum_{n<z}1/n\ge\log z$. For the other direction set $\beta=1+1/\log z$. Then
+\[
+ \log\frac{V(z)^{-1}}{\zeta(\beta)}
+ \le 2\sum_{p<z}(1/p-p^{-\beta})
+ \le\frac{2}{\log z}\sum_{p<z}\frac{\log p}{p}\le4.
+\]
+Indeed $1/p\le 2\lfloor z/p\rfloor/z$, and $\sum_{p<z}\lfloor z/p\rfloor\log p\le\log(\lfloor z\rfloor!)$. Also $\zeta(\beta)\le1+\log z$.
+
+\lead{Sieve bound.} For $D=z^s$, $s\ge100$, there are coefficients $|\lambda_d^\pm|\le1$, supported on $d\le D$, with
+\begin{equation}
+ \sum_{d\mid n}\lambda_d^-\le R_z(n)\le\sum_{d\mid n}\lambda_d^+,
+ \qquad
+ \sum_d\frac{\lambda_d^\pm}{d}=V(z)(1+O(e^{-s})).              \tag{2}
+\end{equation}
+The implied constant is absolute. We include the proof to make the dependence on $s$ explicit.
+
+Split the primes below $z$ into blocks $[z^{2^{-j-1}},z^{2^{-j}})$ for $j\ge0$, omitting empty blocks. Each block product $V_j$ of $1-1/p$ is bounded below by an absolute positive constant by this estimate. Thus its sum of reciprocals is at most an absolute $C_0$. Let $N_j$ count the distinct primes of the block dividing $n$, and set
+\[
+ K_j=2\lfloor s/8\rfloor+2j,\qquad U_j=\sum_{a=0}^{K_j}(-1)^a\binom{N_j}{a},
+ \qquad B_j=\binom{N_j}{K_j+1}.
+\]
+By the alternating binomial identity $0\le U_j-\ind_{N_j=0}\le B_j$. The upper weight $U=\prod U_j$ and lower weight $U-\sum_j B_j\prod_{i\ne j}U_i$ work pointwise by telescoping. In the divisor expansions, each squarefree divisor occurs at most once in each weight, by its block counts. Its size is at most $z^{\sum_j(K_j+1)2^{-j}}=z^{4\lfloor s/8\rfloor+6}\le D$.
+
+Assign independent probabilities $1/p$. Then $\mathbb E B_j\le C_0^{K_j+1}/(K_j+1)!$, so $\sum_j\mathbb E B_j/V_j\ll e^{-s}$ by $C_0^a/a!\le\exp(C_0e^4-4a)$. Independence gives $V(z)\le\mathbb E U\le V(z)\exp(O(e^{-s}))$ and bounds the expected correction by $O(V(z)e^{-s})$. These expectations are the sums in (2). On any interval of length $T$ the two weights therefore differ in total by $O(TV(z)e^{-s}+D)$, by counting multiples.
+
+\newpage
+\parttitle{4}{Testing the local prime density}
+Write $e(u)=\exp(2\pi i u)$. Call a quantity \emph{negligible} if it is $O_B(L^{-B})$ for every fixed $B>0$. All estimates with this convention are uniform when $\delta$ ranges over a fixed compact subinterval of $(0,10^{-3})$. Functions below are in the scaled coordinate $z=(n-X)/A$.
+
+\lead{A polynomial estimate.} Let $\Lambda$ be the von Mangoldt function, equal to $\log p$ on positive powers of a prime $p$, and zero elsewhere. Define the signed measure
+\[
+ \nu=\frac1A\sum_{n\ge1}\Lambda(n)\,\delta_{(n-X)/A}-\dd z ,
+\]
+where $\delta_v$ is a point mass. For a fixed smooth $w$ of compact support and any fixed $B>0$,
+\begin{equation}
+ \int w(z)e(\alpha z^2+\beta z)\dd\nu(z)
+ \quad\text{is negligible uniformly for }|\alpha|,|\beta|\le W L^B . \tag{3}
+\end{equation}
+Here and below $\dd\nu$ denotes integration against $\nu$. Bounded translates of a fixed $w$ are allowed.
+
+We use Theorem 1.1(ii) of Matom\"aki, Shao, Tao and Ter\"av\"ainen \cite{MSTT}, in its circle case with degree two. Take an interval $(Y,Y+T]$ containing the support in $n$, with $Y=X-O(A)$ and $T\asymp A$. It lies in their length range $Y^{5/8+.01}\le T\le Y^{1-.01}$. Their formulas (1.1), (1.4) and (1.6) give arbitrary logarithmic savings for the difference
+\[
+ \Lambda(n)-R_b(n)/V(b),\qquad b=\exp((\log Y)^{1/10}),
+\]
+times \emph{any} quadratic phase, uniformly on all prefixes, normalized by $T$. Their maximum over arithmetic progressions includes each prefix of the original interval, with the same $b$ and $T$. Use the circle with its degree-two filtration and the fixed function $e(u)$, reversing the phase sign for conjugation. Partial summation inserts $w$ at bounded cost.
+
+For the remaining model weight apply (2) with $D=X^{.01}$, $z=b$. Replacing $R_b$ by its upper weight costs $O(e^{-s}+D/(A V(b)))$ after normalization by $A V(b)$. On the grid $d\mid n$, the sum of $w e(\alpha z^2+\beta z)$ differs from $A/d$ times its integral by $O(1+WL^B)$, by total variation. Thus a further error $O(D(1+WL^B)/(A V(b)))$ suffices. Both errors are negligible since $s=\log D/\log b\gg L^{.9}$. Formula (2) now gives (3).
+
+\lead{What remains.} We will test $\nu$ against a smoothed copy of its own local discrepancy. By (3) the test has tiny correlation with quadratic phases. The key is to turn this fact into cancellation on products $mn$, even with arbitrary separate weights on $m$ and $n$.
+
+\newpage
+\parttitle{5}{The test and the product estimates}
+Choose a smooth even probability density $\psi$ supported on $[-\rho,\rho]$ and a smooth compactly supported $w\ge0$ equal to one on $[-C,C]$. Define
+\[
+ \psi_W(z)=W\psi(Wz),\qquad d=\psi_W*\nu,\qquad f=\psi_W*(wd).
+\]
+Evenness gives the exact identity
+\begin{equation}
+ \int w(z)d(z)^2\dd z
+ =\int f\dd\nu=\frac1A\sum_n\Lambda(n) f((n-X)/A)-\int f(z)\dd z.       \tag{4}
+\end{equation}
+On fixed compact sets $d=O(1)$. In an interval of length $O(H)$ near $X$, the primes are $X^{.00005}$-rough, so (2) with $D=X^{.01}$ bounds their number by $O(H/L)$. Powers with exponent at least two have total $\Lambda$-weight $O(L^2)$, since for each exponent consecutive powers near $X$ are separated by $\gg\sqrt X$ and $H=o(\sqrt X)$. Thus $f$ has fixed compact support and $\norm{f^{(a)}}_\infty\ll_a W^a$ for every fixed $a\ge0$, by differentiating the outer kernel.
+
+In addition, for every fixed $B$,
+\begin{equation}
+ \int f(z)e(\alpha z^2+\beta z)\dd z
+ \quad\text{is negligible uniformly for }|\alpha|,|\beta|\le W L^B.     \tag{5}
+\end{equation}
+Expand the convolutions. For shifts $h,k$ of size $\le\rho/W$ the inner integral is (3) with $w(z+h)$ and phase $\alpha(z+h+k)^2+\beta(z+h+k)$. The kernels both have integral one.
+
+\lead{Product estimates.} For any common test $f$ with the support, derivative and cancellation bounds just stated, write $K(m,n)=f((mn-X)/A)$. Each of the following is negligible:
+\begin{align}
+ &\frac1A\sum_{D\le m<2D}\abs{\sum_{n\ge1}K(m,n)}
+       &&(1\le D\le H X^{.01}),                              \tag{6}\\
+ &\frac1A\sum_{M\le m<2M}\sum_{n\ge1} a_m b_n K(m,n)
+       &&(\sqrt X/2\le M\le A X^{-\delta/2}),                 \tag{7}
+\end{align}
+where $|a_m|,|b_n|\le1$. We may allow fixed powers of $L$ times fixed divisor functions in (7) and as outer weights in (6). We prove these assertions in Sections 6 to 8. The weight $f$ may depend on $X$ and on the primes. The support and the constants in the derivative and cancellation bounds are fixed across the family. This uniformity permits the choice of test in (4).
+
+If the left side of (4) is at most $\eta/4$, at most $\eta A$ real centers in the required range have $d((y-X)/A)<-1/2$. Every other center has $\gg_\rho H/L$ primes within $\rho H$, by the bound for prime powers and $\norm{\psi}_\infty<\infty$. This is the local estimate.
+
+\newpage
+\parttitle{6}{Removing the coefficients}
+Write $\wh g(\xi)=\int g(z)e(-\xi z)\dd z$. If $g$ is bounded by a constant on a fixed compact support and the points $\xi_j$ are $s$-separated, then
+\[
+                 \sum_j |\wh g(\xi_j)|^2\ll 1+1/s .
+\]
+Indeed $\int(|\wh g|^2+|\wh g'|^2)\ll1$ by Plancherel. On each of the disjoint intervals of length $\ell=\min(1,s)$ centered at a sample, its squared value is bounded by twice the local mean square plus $2\ell$ times the local integral of $|\wh g'|^2$, by Cauchy--Schwarz.
+
+\lead{Proof of (6).} Poisson summation in $n$ bounds each inner sum by $(A/m)\sum_{j\in\Z}|\wh f(jA/m)|$. The zero term is negligible after normalization by (5). For target saving $L^{-B}$, if $D<H/(2L^B)$ two integrations by parts bound the nonzero modes by $O((D/H)^2)$ inside this Fourier sum. Otherwise keep $1\le|j|\le T=(1+D/H)X^{.001}$. The tail is $O_s(T(2D/(HT))^s)=O(X^{-1})$ with $s=2000$ derivatives. For fixed nonzero $j$ the points have spacing at least $|j|A/(4D^2)$. Hence the remaining normalized contribution is
+\[
+ \ll \sum_{1\le|j|\le T}\left(\frac1D+\frac{D}{|j|A}\right)^{1/2}
+ \ll X^{.011}\left(L^B X^{-1/3}+X^{-1/3+2\delta+.01}\right)^{1/2}.
+\]
+This saves a power of $X$.
+
+\lead{Reduction of (7).} Put $V=X/M$, $I=M/H$, $J=V/H$. Thus $IJ=W$, $MJ=VI=A$, and $I,J$ both grow at least as fixed powers of $X$. Each row has $O(J)$ entries on the support, each column $O(I)$. Cauchy--Schwarz in $m$ removes $a_m$ and leaves pairs $n,n+j$ with $n\asymp V$ and $|j|\ll J$. Cauchy--Schwarz on these $O(VJ)$ pairs removes their coefficients. Expanding the squares bounds the fourth power of the modulus of (7) by a constant times
+\begin{equation}
+ \frac{1}{AW}\sum_{m,n,i,j} K(m,n)\conj{K(m,n+j)K(m+i,n)} K(m+i,n+j).
+ \tag{8}
+\end{equation}
+Here $M^2VJ\cdot AW=A^4$. We take $m,m+i\in[M,2M)$, $n\in\Z$, $|i|\le C_1 I$, $|j|\le C_1 J$, with $C_1$ fixed large enough by the support. Dropping the condition on $m+i$ adds at most $O(I/M)=O(1/H)$ after normalization.
+
+\lead{Larger weights.} For fixed $k,r$, the ordered factorization count $\tau_k$ satisfies $\tau_k^r\le\tau_{k^r}$. For each prime, line up its copies in the $r$ factorizations and label each copy by its $r$ slots. Marginals recover every factorization. Thus $\sum_{n\le Y}\tau_k(n)^r\ll Y(1+\log Y)^{k^r-1}$ by the harmonic series. Truncating weights at $L^T$ costs $O(L^{-T+O(1)})$ in (7) by Cauchy--Schwarz on the support using the row and column counts and fourth moments. For (6) use $O(A/m)$ entries per row. Take $T$ arbitrarily large.
+
+\newpage
+\parttitle{7}{Averaging over the product grid}
+Set $t=m/M$ and $z=(mn-X)/A$. In (8) the four arguments can be replaced by
+\[
+                z,\quad z+jt/J,\quad z+i/(It),\quad z+jt/J+i/(It).
+\]
+In fact $in/A=i/(It)+iz/m$ and $ij/A=O(1/H)$. The cost is $O(W/H)=O(X^{-3\delta})$ by the derivative bound. Let $G(t,z)$ denote the resulting product with the same conjugations, for fixed $i,j$. It has fixed compact support in $z$, is $O(1)$, has first derivatives $O(W)$ and has $s$th derivative in $z$ of size $O_s(W^s)$. Uniformly in the two shifts,
+\begin{equation}
+ \frac1A\sum_{\substack{M\le m<2M\\ n\in\Z}} G\left(\frac mM,\frac{mn-X}{A}\right)
+ =\int_1^2\int_\R G(t,z)\dd z\,\frac{\mathrm dt}{t}
+       +\text{negligible error}. \tag{9}
+\end{equation}
+
+Fix $B\ge1$ and let $R=\lfloor M/(W L^{B+3})\rfloor$. This grows at least as a power of $X$. Average the sum over $x<m\le x+R$ by integrating $\mathrm dx/R$ for $M\le x\le2M$. Boundary rows cost $O((R+1)/M)$. Freeze $t$ at $x/M$ and replace $z$ by $zx/m=(n-X/m)x/A$. Where either product is nonzero there are $O(J)$ possible $n$ and $z=O(1)$. The error is $O(WR/M)$. Poisson in $n$, writing $g_x(z)=G(x/M,z)$, now gives
+\[
+ \int_M^{2M}\sum_{k\in\Z}\wh g_x(kA/x)
+      \left(\frac1R\sum_{x<m\le x+R} e(-kX/m)\right)\frac{\mathrm dx}{x}.
+\]
+The zero mode gives the integral in (9). Sampling bounds the squared Fourier coefficients in sum by $O(1)$ since $A/x\ge J/2$. Beyond $K_0=I X^{\delta/8}$, integration by parts bounds the absolute tail by $O_s(I X^{-(s-1)\delta/8})$, which saves a power for $s>10/\delta$ (use the least $\delta$ on the fixed compact range). By Cauchy--Schwarz in $k$ and $x$, it remains to bound
+\begin{equation}
+ \sum_{1\le k\le K_0}\frac1M\int_M^{2M}
+     \abs{\frac1R\sum_{x<m\le x+R} e(kX/m)}^2\dd x
+ \ll \frac{K_0}{R}+\frac{M L^2}{VR}.                              \tag{10}
+\end{equation}
+
+The diagonal gives the first term. For $1\le r<R$, the length of $[M,2M]\cap[m+r-R,m)$ as a function of $m$ has supremum at most $R$ and variation at most $2R$. The phase $kX(1/m-1/(m+r))$ has monotone derivative of magnitude $\asymp krV/M^2$, at most $O(X^{\delta/8}V/A)=o(1)$. The first derivative bound and partial summation give $O(RM^2/(krV))$ for this weighted sum. Indeed, telescope consecutive exponentials using the reciprocal of $e(\Delta)-1$ for successive phase increments $\Delta$. It has constant real part and monotone imaginary part of size $O(M^2/(krV))$. Summing over $r,k$ proves (10). Its terms are $O(X^{-23\delta/8}L^{B+3})$ and $O(X^{-7\delta/2}L^{B+5})$. This proves (9).
+
+\newpage
+\parttitle{8}{Why quadratic phases suffice}
+We must average the integral in (9) over the shifts, dividing by $IJ=W$. For a desired saving $L^{-B}$, discard $|i|\le I/L^{B+2}$ at cost $O(L^{-B-2}+1/I)$. Put
+\[
+ h=\frac{i}{It},\qquad g_h(z)=f(z)\conj{f(z+h)} .
+\]
+The measure becomes $\mathrm dh/|h|$ with endpoints put in increasing order, and $1/(2L^{B+2})\le |h|\le C_1$. At each $h$ the allowable $i$ form an interval of one sign of length $O(I)$, independent of $j$. The other translation is $jt/J=ij/(Wh)$. By Plancherel the $z$ integral is
+\[
+             \int_\R |\wh g_h(\xi)|^2 e(-\xi ij/(Wh))\dd\xi .
+\]
+The total mass of $|\wh g_h|^2$ is $O(1)$, and for $|\xi|>W L^{B+3}$ the mass is $O(L^{-2B-6})$ by the derivative bound and Plancherel. Integrating $\mathrm dh/|h|$ costs only $O(\log L)$.
+
+\lead{Away from small fractions.} Put $\theta=\xi/(Wh)$, $D=2B+20$ and $Q=\lfloor W/L^D\rfloor$. Choose a reduced $a/b$ with $1\le b\le Q$ and $|\theta-a/b|\le1/(bQ)$ by Dirichlet approximation. If $b>L^D$, the points $\theta i$ modulo one are separated by at least $1/(2b)$ on each block of $\lfloor b/2\rfloor$ consecutive $i$. The sum over $|j|\le C_1 J$ is bounded by $O(\min(J,1/\norm{\theta i}_{\R/\Z}))$, interpreting the minimum as $J$ at a zero. Summing by distance to the nearest integer yields
+\[
+ \frac1{IJ}\abs{\sum_{i,j}e(-\theta ij)}
+ \ll \frac{(1+I/b)(J+b\log(2b))}{IJ}
+ \ll L^{-B-3}.
+\]
+Here $I\ge X^{1/6-\delta}/2$, $J\ge X^{\delta/2}$ and $b\le W/L^D$.
+
+\lead{Near small fractions.} If $b\le L^D$ then $|\theta|\le2 L^{2B+5}$ on the retained range. With $P=4B+30$ we have $|a|,b\le L^P$ and $|\xi-Wh a/b|\le L^P$. Bound the normalized exponential sum trivially by $O(1)$ and cover these strips separately. Set $F(z)=f(z)e(W(a/b)z^2/2)$. The transform of $F(z)\conj{F(z+h)}$ at $u$ equals $\wh g_h(Wh a/b+u)$ up to a constant phase. Taking the Fourier transform also in $h$ and using Plancherel gives
+\[
+ \int_\R |\wh g_h(Wh a/b+u)|^2\dd h
+  =\int_\R |\wh F(v)|^2|\wh F(v+u)|^2\dd v
+  \le \norm{\wh F}_\infty^2\norm F_2^2 .
+\]
+The supremum is negligible by (5) on $|v|\le W L^{P+T}$ for any fixed $T>0$, and $O(L^{-T})$ beyond by $\norm{F'}_1\ll W L^P$. This absorbs the $O(L^{2P})$ strips, the $u$ lengths $2L^P$ and the density bound $2L^{B+2}$. Thus (8) is negligible, proving (7).
+
+\newpage
+\parttitle{9}{From products back to primes}
+It remains to bound the first term on the right of (4), since $\int f$ is negligible by (5). Fix $0<\eps<10^{-4}$, take $0<\delta<\eps/100$ and set
+\[
+ z_0=X^\eps,\qquad D=X^{.01},\qquad s=.01/\eps .
+\]
+In this section rough means $z_0$-rough. We can restrict the sum to rough $n$, losing $O(\sqrt X L^2/A)=o(1)$ after normalization, since only higher powers can change. By (2) an interval of length $Y$ contains $O(Y/(\eps L)+D)$ rough integers. Also
+\begin{equation}
+        \sum_{\substack{n\le2X\\n\ \mathrm{rough}}}\frac1n
+        \le\prod_{z_0\le p\le2X}(1-1/p)^{-1}\ll 1/\eps.          \tag{11}
+\end{equation}
+
+Use Dirichlet convolution $*$, let $\ind$ be the constant function one, and let $U$ be the M\"obius function restricted to $n\le(2X)^{1/3}$. For $n\le 2X$ we have
+\[
+       \Lambda=\sum_{j=1}^3(-1)^{j-1}\binom{3}{j}
+                     U^{*j}*\ind^{*(j-1)}*\log .
+\]
+Indeed, the convolution identity minus $U*\ind$ vanishes up through $(2X)^{1/3}$, so its convolution cube times $\Lambda$ vanishes up through $2X$. Expand using $\ind*\Lambda=\log$. A zeroth convolution power is the identity. This leaves at most six ordered variables, each separately restricted to be rough. Partition them into dyadic intervals $[Y,2Y)$ with $Y$ a power of two starting at one.
+
+\lead{One long variable.} For each position select the tuples where the product of the other lower endpoints is at most $X^{1/3+3\delta}$. The other variables have product $m\le64X^{1/3+3\delta}$, so the selected variable is $\gg X^{2/3-3\delta}$. Two positions cannot qualify at once on the support, and none of the $U$ positions can qualify. The selection ignores the long variable's own label. Sum it on the whole positive axis with its roughness restriction. Replace a logarithm there by $\log(X/m)$ with error $O(1/H)$ per tuple. By (11) and $O(A/m)$ terms per tuple of other variables this costs $O(\eps^{-5}/H)$ after normalization.
+
+Replace roughness there by the upper weight in (2). Bounding the absolute error by the difference of upper and lower weights on the supporting interval costs, before normalization,
+\[
+ \ll L\sum_{\text{other tuples}}\left(\frac{A e^{-s}}{m\eps L}+D\right)
+ \ll A\eps^{-6}e^{-s}+o(A).
+\]
+This uses (11) up to five times and $O(X^{1/3+3\delta}L^5)$ tuples by the harmonic series. There is no extra cost for labels because every tuple has just one set.
+
+Group $m$ with the sieve divisor $d$ as $b=md$. We get $\sum_b c_b\sum_{n\ge1}K(b,n)$ with $|c_b|\ll L\tau_6(b)$ and $b\le64X^{1/3+3\delta+.01}$. Use (6) up to $b\le H X^{.009}$. Above that switch variables, since $X^{2/3-3\delta-.01}\ll n\le2A X^{-.009}$. Dyadic intervals in $n$ now give (7). Both contributions are negligible after normalization.
+
+\newpage
+\parttitle{10}{The remaining products}
+For each remaining box of dyadic labels put $\gamma_i=\log Y_i/L$. On the support the sum of these exponents is $1+O(1/L)$. Put $\lambda=1/3+2\delta$.
+
+\lead{Products that split in two.} If a subset has sum in $[\lambda,1-\lambda]$, group it against its complement. Each resulting coefficient is bounded by $O(L)$ times a fixed divisor function. The groups are independent because their labels are fixed. Both products are $O(X^{2/3-2\delta})$, within the upper limit of (7). Split into the part where the first product is at least $\sqrt X/2$ and its complement, where the second product must be at least $\sqrt X/2$. This split is by a cutoff on one variable. Use the large product as the first variable in (7), partitioning from $\sqrt X/2$ upwards by factors of two. All $O(L^6)$ boxes together contribute negligibly after normalization.
+
+\lead{Products that do not split.} Every individual exponent is below $\lambda$. Indeed, one above $1-\lambda$ would have been treated as long. Take the first partial sum reaching $\lambda$. It exceeds $1-\lambda$, so its last exponent lies between $1-2\lambda$ and $\lambda$. The corresponding rough variable $r$ thus satisfies
+\[
+             X^{1/3-5\delta}\le r\le X^{1/3+3\delta}.
+\]
+For fixed $r$ the complementary product $t$ is rough, $|rt-X|\ll A$, so there are $O(A/(r\eps L)+D)$ choices. Since $t\le2X$ it has at most $2/\eps$ prime factors counted with multiplicity, hence at most $5^{2/\eps}$ factorizations into the remaining slots. The reciprocal sum over the indicated rough $r$ is $O((\delta L+1)/(\eps L))$, by the interval count on $O(\delta L+1)$ dyadic intervals. Also $\sum_r D\ll X^{.347}$. Counting a tuple once for its crossing position, with at most six possible positions, and allowing $O(L)$ for the coefficients gives $O_\eps(\delta)+o_\eps(1)$ after normalization.
+
+Combining the estimates in (4) gives
+\[
+          \int w d^2\dd z\le C_2\eps^{-6}\exp(-.01/\eps)+C_3(\eps)\delta+o(1).
+\]
+For the fixed cutoffs, choose $\eps$ small enough, then $\delta_0<\eps/100$ small enough, that the first two contributions together are below $\eta/8$. The errors vanish uniformly on fixed closed subintervals of $(0,\delta_0)$. Section 5 now gives the local estimate. This proves the theorem. \nobreak\hfill\rule{.62em}{.62em}
+
+\begingroup
+\small
+\renewcommand{\refname}{\color{accent}\sffamily References}
+\begin{thebibliography}{9}\setlength{\itemsep}{2pt}
+\bibitem{A} G.\ Amato, M.\ F.\ Hasler, G.\ Melfi and M.\ Parton, \href{https://www.rivmat.unipr.it/vols/2016-7-1/amato-et-al.html}{Primitive weird numbers having more than three distinct prime factors}, Riv.\ Mat.\ Univ.\ Parma 7 (2016), 153--163.
+\bibitem{BE} S.\ J.\ Benkoski and P.\ Erd\H os, \href{https://old.renyi.hu/~p_erdos/1974-24.pdf}{On weird and pseudoperfect numbers}, Math.\ Comp.\ 28 (1974), 617--623.
+\bibitem{M} G.\ Melfi, \href{https://doi.org/10.1016/j.jnt.2014.07.024}{On the conditional infiniteness of primitive weird numbers}, J.\ Number Theory 147 (2015), 508--514.
+\bibitem{MSTT} K.\ Matom\"aki, X.\ Shao, T.\ Tao and J.\ Ter\"av\"ainen, \href{https://doi.org/10.1017/fmp.2023.28}{Higher uniformity of arithmetic functions in short intervals I.\ All intervals}, Forum Math.\ Pi 11 (2023), \href{https://arxiv.org/pdf/2204.03754\#page=3}{Theorem 1.1(ii)}.
+\end{thebibliography}
+\endgroup
+
+\end{document}

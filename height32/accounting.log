@@ -1,0 +1,5 @@
+shared inside primary 2 COMPLETE 1000000000000000000000 8 2 469960 58922 155819472704101586 {'general': 628321, 'edge': 776120, 'dense': 594203, 'fast': 591679, 'prune': 0, 'ends': 10053, 'small': 0, 'modular': 79321, 'checked': 60349, 'unknown': 0, 'raw': 667, 'maxidx': 48023}
+primary 2 alone COMPLETE 1000000000000000000000 8 2 469960 58922 155819472704101586 {'general': 628321, 'edge': 925920, 'dense': 594203, 'fast': 591679, 'prune': 0, 'ends': 10053, 'small': 0, 'modular': 125632, 'checked': 87570, 'unknown': 0, 'raw': 667, 'maxidx': 48023}
+shared across primary parts COMPLETE 1000000000000000000000 8 0 469960 0 155819472704101586 {'general': 600502, 'edge': 563947, 'dense': 566392, 'fast': 563947, 'prune': 0, 'ends': 9757, 'small': 0, 'modular': 41471, 'checked': 30849, 'unknown': 0, 'raw': 667, 'maxidx': 48023}
+undivided COMPLETE 1000000000000000000000 1 0 469960 469960 155819472704101586 {'general': 813818, 'edge': 2512689, 'dense': 779653, 'fast': 776589, 'prune': 0, 'ends': 12055, 'small': 0, 'modular': 425931, 'checked': 249900, 'unknown': 0, 'raw': 667, 'maxidx': 48023}
+Both partitions reconstruct every counter exactly.

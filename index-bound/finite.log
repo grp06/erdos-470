@@ -1,0 +1,19 @@
+odd 201/100 smooth {'nodes': 11897, 'scaled': 10089, 'direct': 147}
+through exponent 1 17293
+through exponent 2 35798
+through exponent 3 42428
+through exponent 4 45329
+through exponent 5 45648
+through exponent 6 45687
+even 201/100 smooth {'nodes': 45687, 'direct': 3190, 'scaled': 35254}
+odd 256/125 78 primes {'nodes': 251572, 'direct': 255, 'scaled': 232226, 'group': 8399}
+through exponent 1 260828
+through exponent 2 701878
+through exponent 3 1141744
+through exponent 4 1335677
+through exponent 5 1448800
+through exponent 6 1532496
+through exponent 7 1581383
+through exponent 8 1599945
+through exponent 9 1601266
+even 2099/1000 78 primes {'nodes': 1601266, 'direct': 12638, 'scaled': 881097, 'group': 627957}

@@ -1,0 +1,43 @@
+{
+  "counters_including_repeated_work": {
+    "checked": 646890,
+    "dense": 6527006,
+    "edge": 8788678,
+    "ends": 110513,
+    "fast": 6499255,
+    "general": 6902295,
+    "maxidx": 48023,
+    "modular": 954191,
+    "prune": 0,
+    "raw": 7337,
+    "small": 0,
+    "unknown": 0
+  },
+  "exits_checked": 11,
+  "primary": {
+    "calls": 469960,
+    "owned": [
+      58999,
+      58804,
+      58922,
+      58710,
+      58712,
+      58394,
+      58293,
+      59126
+    ],
+    "signature": 155819472704101586
+  },
+  "secondary": {
+    "calls": 111379,
+    "owned": [
+      27394,
+      27833,
+      28014,
+      28138
+    ],
+    "signature": 13277880936949459649
+  },
+  "solved": false,
+  "through": 1000000000000000000000
+}

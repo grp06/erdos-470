@@ -1,0 +1,5 @@
+limit 1500 L 85 primes 205 failed pairs 1240 cliques 4967 worst prefix (269, 271, 541, 809, 811) bound < 1.571161
+limit 2500 L 60 primes 333 failed pairs 3878 cliques 23727 worst prefix (149,) bound < 2.206403
+Y 8940 total upper bound 452660491/167927275 approx 2.6955745634531376
+Y 90000 total upper bound 1494560429/564196350 approx 2.649007617649423
+abundancy upper bound 19296/9191

@@ -1,0 +1,25 @@
+odd 256/125 78 primes {'nodes': 251572, 'direct': 255, 'scaled': 232226, 'group': 8399}
+8399 odd group certificates reconstructed
+through exponent 1 260828
+through 50000
+through 100000
+through 150000
+through exponent 2 701878
+through 200000
+through 250000
+through 300000
+through 350000
+through exponent 3 1141744
+through 400000
+through 450000
+through exponent 4 1335677
+through 500000
+through 550000
+through exponent 5 1448800
+through 600000
+through exponent 6 1532496
+through exponent 7 1581383
+through exponent 8 1599945
+through exponent 9 1601266
+even 2099/1000 78 primes {'nodes': 1601266, 'direct': 12638, 'scaled': 881097, 'group': 627957}
+627957 even group certificates reconstructed

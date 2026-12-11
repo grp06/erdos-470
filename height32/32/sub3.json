@@ -1,0 +1,18 @@
+{
+  "args": [
+    "./split",
+    "32",
+    "8",
+    "2",
+    "3"
+  ],
+  "exit": 0,
+  "log": "3e62384fa4731b49a4c7c7810565ba5dc2cdc5f896a474dc7f6210c0dbee91eb",
+  "source": {
+    "generate.py": "a5a02ff240b017f06e3259c912bb3665b92c6f0240d8f1991fc37328bf52c80a",
+    "repeat32.cpp": "33f4dfc0d4884b697e87def00435157dc404f6e1dff3ec8a3249f2fa6980527d",
+    "run_split.py": "52a1ebba4b37f99c67823171f0492f7f72dc94825a398946db481a7036d64e12",
+    "split": "0681578779be5c7e02b7696d76e81834980a3ded0613a01db0b065bd87d594c0",
+    "split.cpp": "01ded3043dc9e61a085667fd08ab69061ca7d5aefd5ea390c7612c544d7d9af3"
+  }
+}

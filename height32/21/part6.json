@@ -1,0 +1,27 @@
+{
+  "exit": 0,
+  "result": {
+    "counters": {
+      "checked": 50485,
+      "dense": 593717,
+      "edge": 775941,
+      "ends": 10100,
+      "fast": 591201,
+      "general": 627836,
+      "maxidx": 48023,
+      "modular": 82011,
+      "prune": 0,
+      "raw": 667,
+      "small": 0,
+      "unknown": 0
+    },
+    "cut": 469960,
+    "exponent": 21,
+    "log": "806fd4d0d5325b864ed0e4f507e7302a846a087610497a709543c27c0065d635",
+    "owned": 58293,
+    "part": 6,
+    "parts": 8,
+    "signature": 155819472704101586,
+    "source": "33f4dfc0d4884b697e87def00435157dc404f6e1dff3ec8a3249f2fa6980527d"
+  }
+}

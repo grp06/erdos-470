@@ -1,0 +1,56 @@
+{
+  "binaries": {
+    "repeat32": "e42e26aeb1c566eb95efc9f1dc56f48390257a75718ccf605b78a399ce58ef7f",
+    "route": "789a6faf34023f6b71c93bc87084b05bc09485cc91ddd3ea9d39f18af9c67302",
+    "small": "b4cc2e11e6ce2d6801d58b0a23e5d270c179372e3756d3b36e90aaefbc1fe3f7",
+    "split": "0681578779be5c7e02b7696d76e81834980a3ded0613a01db0b065bd87d594c0"
+  },
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "controls": {
+    "route": 1,
+    "small": 0
+  },
+  "files": {
+    "part0.json": "808ce32407d7e4c69768c3b5fb17a96de8c37fec805e62dbab12bec5d877f4df",
+    "part0.log": "0a5f38413108029ae262076f6fcadd851fd7ed9c2cdbd864b06b73d45dfded5b",
+    "part1.json": "daee7376852b627106559f3301aca8be3aa0df3d922e5f6db12b4568958a321e",
+    "part1.log": "c81c76401f3a38d5d3650cc8c7bd399bad973069b0914f49c739f3dce5bb4cf2",
+    "part3.json": "c32d0b3cb771906f9e291df373a9b30d3e4b3ec23776d41ab78e386fcdf9deb5",
+    "part3.log": "c077ceb8a0539169122d648e779ba2b9dcd1613e2961996de1e916d7f6d9cead",
+    "part4.json": "81794d1ffff2981c34729503e13361b9dc0b1e698a1c6b925cefd1cc0ad7c41c",
+    "part4.log": "382c567b8543cb1e752e4d81eee91438f56178f6b681ff2c7d111ebd379c0ea7",
+    "part5.json": "2cd520049b89ad567b1c88a4cede7d4fce7c862a55be2fe005da21d3cae1ba57",
+    "part5.log": "aa12b0380db101efd6e602be2e71e95682643bb5715828282e94602958ea3bbe",
+    "part6.json": "4ef764e9a450fd907f46e9b57c5231f1d7b1e4f72f604a7d833f3f87d67ee086",
+    "part6.log": "806fd4d0d5325b864ed0e4f507e7302a846a087610497a709543c27c0065d635",
+    "part7.json": "0d7f7268f63d154a5a7772a10e9ecb342811415c925840fe8e5ca87968e0b2b8",
+    "part7.log": "af5cb2214c175b1041fb2b5878b493602720655d7259784d9a845d7668bca4bb",
+    "route.log": "094464e7cbdd0e8c941563084c472f8c000265996fb6e7608e82eeab6fdde70b",
+    "small.log": "1c6a902a4e612e1d7e26af0bfca0af6afa7b678cddc03adbf2da74d4baff4bd2",
+    "sub0.json": "46c5d41ff25d5dd4c4d9ef5f047b50155a07c1b021d040364fe53e7d5dc2ca86",
+    "sub0.log": "c43cf6b7acada4d073b25711c02a345eaf2fdcdf3782eef3f087985084262d0b",
+    "sub1.json": "91452cda87afd1d02982f0d8cb9542ce8f55607c2203bc434e78d35c6632a6f0",
+    "sub1.log": "bc4aeef2dcb9ae573e799432425a42f043f9c08b8769bcfee8c99195ef76a814",
+    "sub2.json": "e675bd796891f82f334fecfcf5ea94425ca69d98fe01a7cd1b0d2a63fd8161e4",
+    "sub2.log": "9f46d96649d5be336632d0a8b2c8b1fcbbf1eabd4296d981a6dc835941ce5555",
+    "sub3.json": "5b30c0295cdb4babb8a0184e9cbb59bfaa3d5aeb211c0376bb51eb3102eb18bd",
+    "sub3.log": "7fcc0a3502f72b8e46372d297c4140d59d6ae7b5fe38bf5087eb47c596e21d6d"
+  },
+  "flags": [
+    "-O3",
+    "-std=c++17",
+    "-fsanitize=undefined",
+    "-fno-sanitize-recover=undefined"
+  ],
+  "height": 1000000000000000000000,
+  "provenance": "Fresh run with audit.py",
+  "sources": {
+    "audit.py": "b7a1cdba4584f72cde2203d68150a2cf605979cd98a4a1817a814e00af598c65",
+    "drive.py": "c7b2c7d9a90f6fb19ad5d0160102bfc2b27fd2e2a0855e03a751a4985a93012b",
+    "generate.py": "a5a02ff240b017f06e3259c912bb3665b92c6f0240d8f1991fc37328bf52c80a",
+    "repeat32.cpp": "33f4dfc0d4884b697e87def00435157dc404f6e1dff3ec8a3249f2fa6980527d",
+    "route.cpp": "7d9f484d8067af1b969c27d5733b455be72976b601f9ebf69bd7eb9aabe6e422",
+    "run_split.py": "52a1ebba4b37f99c67823171f0492f7f72dc94825a398946db481a7036d64e12",
+    "small.cpp": "e54e1808be8c41caff67699c7db71780f8918cf70b8e184f06f0dcf5b9f1fa11"
+  }
+}

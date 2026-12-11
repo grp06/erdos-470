@@ -1,0 +1,177 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=1.03in,right=1.03in,top=1.02in,bottom=1.0in]{geometry}
+\usepackage{amsmath}
+\usepackage{amssymb,amsthm,xcolor}
+\DeclareFontShape{OMX}{cmex}{m}{n}{<-> cmex10}{}
+\definecolor{accent}{HTML}{12544E}
+\definecolor{ink}{HTML}{152121}
+\definecolor{weak}{HTML}{506362}
+\usepackage[hypertexnames=false,colorlinks=true,linkcolor=accent,urlcolor=accent,citecolor=accent,
+pdftitle={Prime ratios in weird numbers}]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.6pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{1em}
+\raggedbottom
+\newcommand{\parttitle}[2]{\par{\sffamily\bfseries\color{accent}\fontsize{18}{21}\selectfont #1\enspace #2\par}\nobreak\vspace{2pt}}
+\newcommand{\lead}[1]{\par\smallskip{\color{accent}\bfseries #1}\enspace\ignorespaces}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\conj}[1]{\overline{#1}}
+\newcommand{\wh}[1]{\widehat{#1}}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\ind}{\mathrm{1}}
+\newcommand{\phase}{\mathrm e}
+\newcommand{\lx}{\log X}
+\newcommand{\co}[1]{{\color{accent}#1}}
+\linespread{1.105}
+\begin{document}
+\color{ink}
+\setlength{\abovedisplayskip}{6pt plus 1pt minus 1pt}
+\setlength{\belowdisplayskip}{6pt plus 1pt minus 1pt}
+{\sffamily\bfseries\fontsize{23}{27}\selectfont Prime ratios in weird numbers\par}
+\smallskip
+A positive integer is \emph{weird} if its proper divisors sum to more than the number but no subset sums to it. Let $W(X)$ count the weird numbers
+\[
+              n=2^kqr\le X,\qquad k\ge1,\qquad q<r\ \text{odd primes}.
+\]
+All of them are primitive, meaning here that every proper divisor is deficient. We show that the two primes have a strong preference for integer ratios.
+
+\lead{Theorem.} As $X$ tends to infinity, $W(X)\asymp X^{1/3}/\log X$. For each fixed $\epsilon>0$, at most $O_\epsilon(X^{1/3}/\log^2 X)$ of these numbers have $r/q$ at distance at least $\epsilon$ from every integer.
+
+Conversely, fix any positive integer $b$. A positive proportion of the numbers counted by $W(X)$ satisfy
+\[
+                      0<r/q-b<X^{-1/9}.
+\]
+For $b\ge2$ a positive proportion also satisfy $0<b-r/q<X^{-1/9}$. In either assertion one may prescribe arbitrary reduced residue classes for $q$ and $r$ modulo any fixed positive integer. The proportions are lower bounds and may depend on these choices.
+
+The upper bound uses elementary sieve and exponential sum estimates. The lower bound uses the local prime estimate proved in the companion paper \emph{Infinitely many primitive weird numbers}, abbreviated [P]. This note leaves the odd case of Erd\H os 470 open.
+
+\parttitle{1}{Reducing the divisor sums}
+Write $S=2^{k+1}-1$. If $q\le S$, the proper divisors $2^i qr$ for $i<k$ sum to $(2^k-1)qr$ and the missing $qr$ comes from the binary expansion of $q$ times $r$. Take $q>S$ and put
+\[
+     d=q-S,\qquad E=\sigma(n)-2n=S(q+1)-dr,\qquad j=\lfloor E/r\rfloor .
+\]
+The proper divisors total $n+E$, so one can make $n$ exactly when one can omit $E$. Weirdness requires $E>S$ by binary expansion. Hence $dr<Sq$, $d<S$, and $E<Sq<qr$ since $d\ge2$. Primitivity follows as in [P, \S1]. Of the three single-prime deletions, removing $r$ gives the largest divisor ratio, and $2^kq$ has excess $S-q<0$.
+
+For $0<d<S$ and $E>0$, a sum for $E$ would have to be $xq+yr+z$ with each coefficient independently in $\{0,\ldots,S\}$, by binary expansion. For $0\le y\le j$ the quotient on dividing $E-yr$ by $q$ is already below $S$. It is the remainder that decides. Since $E-yr\equiv S-(d+y)r\bmod q$, weirdness is equivalent to
+\[
+               0<(-tr\bmod q)<d\qquad(d\le t\le d+j,\ t\in\Z).
+\]
+Here remainders are nonnegative. This reduction uses the classical divisor description in \href{https://arxiv.org/pdf/1504.02761#page=2}{Iannucci, \S\S2--3}.
+
+\newpage
+\parttitle{2}{Two endpoints decide weirdness}
+Write $r=bq+h$ with $|h|<q/2$ and put $u=(-dr\bmod q)$. Since $d<q/2$, consecutive residues inside $(0,d)$ must differ by exactly $-h$. Conversely, a line with both endpoints in this interval stays there. Thus the test on page 1 is simply
+\begin{equation}
+                   0<u<d,\qquad 0<u-jh<d .                          \tag{1}
+\end{equation}
+In particular $j|h|<d$. This already explains why a large $j$ forces a nearly integral ratio. We will count the cases of small $j$ separately.
+
+\lead{Two restrictions.} Write $w=(dr+u)/q$. Then
+\begin{equation}
+            r=\lfloor wq/d\rfloor,\qquad |h|>S/d,\qquad j^2<2d.    \tag{2}
+\end{equation}
+The first identity follows from $0<u<d$. If $0<h\le S/d$, then $dh\le S$, so $u\ge d$. If $0<-h\le S/d$ then $u=d|h|\ge d$. Also $h=0$ is impossible.
+
+For the last claim assume $j\ge1$. Now $j<d^2/S<d$. Let $a=S-bd$ and write $E/r=j+\theta$ with $0\le\theta<1$. The line $u-(t-d)h$ lies in $(0,d)$ on $[d,d+j]$. At $t=q/(b+1)$ its value is an integer multiple of $t$, since $q\mid u+dh$. Thus $q/(b+1)$ cannot belong to the interval, so $a<0$ or $a>(b+1)j$. But
+\[
+         a=b(j+\theta)+(d+j+\theta)h/q-S/q .
+\]
+Since $d+j+\theta<2d<q$, the first case gives $bj<|h|+1$ and the second gives $j<b+|h|$. We have $1\le b\le S/d+1/2$ from $dr<Sq$, so $b\le |h|$ by integrality. Thus $j\le2|h|$, and $j|h|<d$ proves (2). For a related length bound see \href{https://zenodo.org/records/24721868}{Yi Yu's preprint}.
+
+\lead{Grouping by size.} Fix $S$. Use intervals $D\le d<2D$ and $J\le j<2J$ with $D,J$ powers of two. Keep $j=0$ separate. Put $B=S/D$. Since $r=S(q+1)/(d+j+\theta)$, in every case
+\[
+       r\asymp BS,\qquad n\asymp BS^3,\qquad b\asymp B,\qquad w\asymp S.
+\]
+For $j=0$, $|w-S|\ll B$. For $j\ge1$ we have $|w-S|\ll BJ$ and
+\[
+  |r-bq|<2D/J,\qquad |r-Sq/d|\ll B^2 J .
+\]
+Indeed the latter follows directly from the formula for $r$, and $w=dr/q+O(1)$ gives the index bounds. As $|bq-Sq/d|=(bq/d)|d-S/b|$, this gives the two useful interval lengths
+\begin{equation}
+ |d-S/b|\ll T=J+\frac{D}{B^2J},\qquad
+ H=\min(B^2J,D/J),\qquad TH\asymp D.                                \tag{3}
+\end{equation}
+For fixed $d,b$, the possible $r$ lie in an interval of length $O(H)$.
+
+\lead{Two examples around 470.} Both pairs below give weird numbers at $k=80$. The ratios are rounded. In each row, $j=5$. Test (1) uses just the two values $u$ and $u-5h$.
+\[
+\setlength{\arraycolsep}{4pt}\begin{array}{rrr}
+q&r&r/q\\
+2422996004457436461253261&1138808113610187264221437409&469.99999650\\
+2422996004380779199254301&1138808130543776439791710829&470.00000350
+\end{array}
+\]
+
+\newpage
+\parttitle{3}{Counting the pairs}
+Let $L=\log S$. We claim that for $D\ge S^{.99}$ each $(D,J)$ block, and also the $j=0$ block for this $D$, contains $O(S/L^2)$ pairs. First we prove the sieve estimate that handles the shortest intervals.
+
+\lead{A curved graph.} Suppose $I\subseteq[D,2D]$ is an interval of length at most $T$, with $S^{.7}\le T\ll S$, $S^{.99}\le D\le S$ and $w\asymp S$. The number of integers $d\in I$ for which both $S+d$ and $\lfloor w(1+S/d)\rfloor$ are prime is $O(T/L^2)$.
+
+Use the upper divisor weights $\lambda_e$ of [P, (2)] with level $P=S^{.0001}$ and sifting threshold $P^{1/100}$. Their divisor sums are nonnegative and at least one on the primes in question. We have $|\lambda_e|\le1$ and $\sum_{e\le P}\lambda_e/e\ll 1/L$. For $e,c\le P$ require $d\equiv-S\bmod e$ and $\{w(1+S/d)/c\}<1/c$. The \href{https://personal.science.psu.edu/rcv4/Vol2/Vol2.pdf#page=406}{Erd\H os--Tur\'an inequality} with cutoff $K=\lfloor S^{.01}\rfloor$ counts these $d$ as
+\[
+         \frac{|I|}{ec}+O(1+T/K+S^{.55}\log S).
+\]
+Indeed for frequency $1\le l\le K$ the phase in the progression index has second derivative of size $\asymp l e^2 S^2/(cD^3)$, between constant multiples of $S^{-1.001}$ and $S^{-.95}$. The \href{https://assets.cambridge.org/97805213/39278/excerpt/9780521339278_excerpt.pdf#page=8}{second derivative test} therefore gives $O(S^{.55})$ for each exponential sum. On summing with weights $\lambda_e\lambda_c$, the $P^2$ errors total $o(T/L^2)$. This proves the claim for the graph. A single upper weight likewise bounds the number of primes above the threshold in any interval of length $U$ by $O(U/L+P)$.
+
+\lead{Apply the bound.} At $j=0$ there are $O(B)$ indices $w$. Use the graph estimate with $T=D$. For $1\le J<S^{.2}$, we have $T\asymp D/(B^2J)\gg S^{.77}$. For each of $O(B)$ choices of $b$ and $O(BJ)$ choices of $w$, apply the same estimate on (3). This costs $O(B^2JT/L^2)=O(D/L^2)$. For $J\ge S^{.2}$ both $T$ and $H$ are $\gg S^{.2}$ by (2). Sieve first for $q$ and then, for each $q$, for $r$. The cost is $O(BTH/L^2)=O(S/L^2)$.
+
+\lead{Sum over sizes.} Without sieving, (3) gives $O(BTH)=O(S)$ pairs per block, since $T,H\ge1$. At $j=0$ use $O(B)$ indices per $d$. Thus $D<S^{.99}$ contributes $O(X^{1/3.01}\log^2 X)$ in total, since $n\gg S^{3.01}$ there. Elsewhere the number of $D$ blocks for each $S$ is $O(1+\log^+(X/S^3))$, since $n\asymp BS^3$. The $J$ blocks cost a factor $O(L)$, or $O_\epsilon(1)$ when $|h|/q\ge\epsilon$, by (1). Geometric summation over $S=2^{k+1}-1\ll X^{1/3}$ gives both asserted upper bounds. In this sum, $S<X^{1/4}$ is negligible even without sieving, and above that cutoff $L\asymp\log X$. Here $\log^+x=\max(0,\log x)$.
+
+\lead{Why the small cases look different.} The argument also shows that any bounded range of $j$ contributes only $O(X^{1/3}/\log^2 X)$, with the constant depending on that range. In particular the fraction with $E<r$ tends to zero. At $k=14$, however, 2,142 of the 3,118 examples have $E<r$. The accompanying integer check reproduces \href{https://arxiv.org/pdf/1504.02761#page=3}{Iannucci's counts} for each $k$ through 14. These finite counts do not give an effective threshold for the asymptotic result.
+
+\newpage
+\parttitle{4}{Primes in a prescribed class}
+We record precisely the version of [P, \S2] used below. Fix $\rho,C,\eta>0$, a positive integer $Q$ and a reduced class $c\bmod Q$. Write
+\[
+             A=Y^{2/3-\delta},\quad H=Y/A,\quad W=A/H,\quad L=\log Y .
+\]
+For all sufficiently small fixed $\delta>0$ and sufficiently large $Y$, all but a set of measure at most $\eta A$ of the centers in $[Y-CA,Y+CA]$ have $\gg H/L$ primes congruent to $c\bmod Q$ within distance $\rho H$. The estimate is uniform for $\delta$ in any fixed compact subinterval of the permitted range. The constants may depend on all the fixed parameters.
+
+Here are the changes to the proof of [P]. Numbers in this section refer to its sections and displays. Put $\Phi=\varphi(Q)$ and in \S\S4--5 replace $\Lambda(n)$ by $\Phi\,\ind_{n\equiv c\ (Q)}\Lambda(n)$. Keep the same Lebesgue term in the measure. The maximum over progressions in \href{https://doi.org/10.1017/fmp.2023.28}{Matom\"aki, Shao, Tao and Ter\"av\"ainen, Theorem 1.1(ii) and (1.4)}, includes each prefix intersected with the class. Hence it gives the same logarithmic savings against the model with the same restriction and factor $\Phi$.
+
+\lead{The model in (3).} Omit the primes dividing $Q$ from each block in \S3. Block products can only increase, so the proof is unchanged. For $z>Q$ the new density is $V(z)Q/\Phi$. Every sieve divisor $e$ is coprime to $Q$. On a reduced class the sifted indicator agrees with the old one, and the grid $e\mid n$ in the class has step $Qe$. Thus the factor $\Phi/Q$ cancels the change in density. The errors from counting multiples and from total variation grow by at most a constant depending on $Q$. This proves (3) for the new measure. The argument giving (4) and (5) goes through with constants depending on $Q$, including the bounds on prime powers and derivatives.
+
+\lead{The product estimates.} In (6) allow the inner variable to lie in one residue class modulo $Q$, which may depend on the row $m$. Poisson summation bounds the inner sum by
+\[
+           \frac{A}{Qm}\sum_{l\in\Z}|\wh f(lA/(Qm))|.
+\]
+The shift changes only phases. On $D\le m<2D$ the nonzero frequencies for a fixed $l$ have spacing at least $|l|A/(4QD^2)$. Use $D<H/(2QL^B)$ for the small case of \S6 and truncate the other case at $(1+QD/H)Y^{.001}$. The same estimates save a power of $Y$ in the latter case. For (7) split $mn\equiv c\bmod Q$ over the $\Phi$ possible unit classes for $m$. Each summand merely restricts two separate coefficients.
+
+In \S9 keep the product restriction through the expansion of the long variable's sieve weight. Its approximation error grows by at most $\Phi$. After grouping, the condition is $bn\equiv c\bmod Q$, exactly the two cases above. In \S10 the split boxes use (7), while the upper bound on the remaining boxes may drop the restriction at cost $\Phi$. Choose the sieve parameter and then the upper bound on $\delta$ with this fixed loss. This gives the stated estimate by the same variance argument.
+
+\newpage
+\parttitle{5}{Every integer occurs}
+Fix $b\ge1$, put $M=b+1$ and take either sign, using only the positive sign for $b=1$. Lift the two prescribed classes to reduced classes modulo the least common multiple of their modulus and $M$. Such lifts exist by the Chinese remainder theorem. Let $c$ denote their sum modulo $M$. Set $A=S^{2/3-\delta}$ and $H=S/A$. Use $A\le |t|\le2A$ of the chosen sign and put
+\[
+ d_0=(S-t)/b,\quad F(t)=t^2/d_0,\quad q_0=S+d_0,\quad
+ r_0=bq_0+Mt+F(t)-H/100 .
+\]
+Keep only the $t$ satisfying
+\[
+                  \frac{.4}{M}\le\left\{\frac{F(t)-c}{M}\right\}\le\frac{.6}{M}.
+\]
+They have measure $(.2/M+o(1))A$. Indeed $|F'|\asymp_b A/S$ and $F''=O_b(1/S)$, so its derivative changes by a relative $O_b(S/A^2)=o(1)$ on a complete period, and the incomplete periods cost $O_b(H)$.
+
+The centers are within $O_b(A)$ of $MS/b$ and $MS$. Their derivatives are $-1/b$ and $b+o(1)$. Apply page 4 at these two base points, whose scales differ from $A,H$ by bounded factors. For any fixed sufficiently small $\rho>0$, taking the exceptional measure parameter small enough leaves $\gg_b A$ values of $t$ with $\gg H/\log S$ prime choices in each class within $\rho H$ of its center.
+
+\lead{Where the excess lands.} For such primes $q,r$ put $a=S-b(q-S)$, $h=r-bq$, $g=h-Ma$ and $T=(F(a)-g)/M$. Then $|a-t|\le b\rho H$, so $F(a)=F(t)+O_b(\rho)$ and $g=F(t)-H/100+O_b(\rho H)$. Since $g\equiv r+q\equiv c\bmod M$, choosing $\rho$ small gives
+\[
+ \frac{H}{200M}<T<\frac{H}{50M},\qquad
+ \frac{.35}{M}<f=\{T\}<\frac{.65}{M}.
+\]
+Write $l=\lfloor T\rfloor$. Since $q=Md+a$, direct expansion yields
+\[
+ E=S+aq-dh=S+(q-a)T=S+ql+u,\qquad
+          .29S/b<u=qf-aT<.71S/b.
+\]
+For the bounds on $u$ we used $q\sim MS/b$ and $|a|T\le(.04+o(1))S/M$. We have $|h|(l+1)/b<.1S/b$, as $|h|\le(2+o(1))MA$. Thus $E$ exceeds every $qx+ry+z$ with $x+by\le l$ and $z\le S$, since $y\le l/b$. For $x+by\ge l+1$ the sum is at least $(q-|h|/b)(l+1)>E$, since $d\sim S/b$. Also $0<E<qr$ and $S<q<r$. Hence the number is primitive weird.
+
+Each pair occurs over measure at most $2b\rho H$. Integration gives $\gg S/\log^2 S$ pairs per scale. Choose $\gg\log S$ scales separated by a factor of four within a fixed closed range of admissible $\delta>0$. The $|a|$ ranges are disjoint. Take the largest $k$ with $2M^2S^3/b\le X$. Then $S\asymp_b X^{1/3}$ and $n\sim M^2S^3/(2b)$, giving $\gg X^{1/3}/\log X$ distinct numbers. Finally $h\sim Mt$ gives the prescribed sign and $|h|/q\ll_b S^{-1/3-\delta}=o(X^{-1/9})$ for large $X$. This proves the theorem.
+\end{document}

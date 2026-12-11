@@ -1,0 +1,6 @@
+cpu 15.0 node 0
+general 571442 edge 724992 dense 544696 fast 542325 prune 0 ends 10100 small 0 modular 77998 checked 47524 unknown 0 raw 667 maxidx 48023
+ 43046721 625 961 4489 block 463089
+general 627836 edge 775941 dense 593717 fast 591201 prune 0 ends 10100 small 0 modular 82011 checked 50485 unknown 0 raw 667 maxidx 48023
+ block 469960
+COMPLETE 1000000000000000000000 8 6 469960 58293 155819472704101586

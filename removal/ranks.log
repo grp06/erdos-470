@@ -1,0 +1,42 @@
+n = 15385835656914781769088888678542636670933251065185    excess = 144637064993079918109127734590
+  1. 3   insufficient total
+  2. 5   works with 40 terms
+  3. 7   works with 40 terms
+  4. 11   works with 48 terms
+  5. 547   insufficient total
+  6. 1291   insufficient total
+  7. 271991567   all 9 residues excluded
+  8. 651971495359   no possible B
+  9. 106375469231561831867   insufficient total
+n = 11175018629227914188393997765640676888326389369735    excess = 1081567721603999846840509819122
+  1. 3   insufficient total
+  2. 5   works with 100 terms
+  3. 7   insufficient total
+  4. 11   insufficient total
+  5. 547   works with 60 terms
+  6. 1291   gap between multiples of p
+  7. 271893301   insufficient total
+  8. 4877077506121   no possible B
+  9. 10332241251296775761   insufficient total
+n = 27199792571142744470318960389054494907374949365    excess = 4737537563479991525918332950
+  1. 3   works with 38 terms
+  2. 5   insufficient total
+  3. 7   insufficient total
+  4. 11   insufficient total
+  5. 547   insufficient total
+  6. 1291   insufficient total
+  7. 275429029   all 5 residues excluded
+  8. 21088583161   no possible B
+  9. 5741335494797205491   insufficient total
+n = 217031269175231615841996507184903210280754795    excess = 668292943873029502481056554
+  1. 3   insufficient total
+  2. 5   insufficient total
+  3. 7   insufficient total
+  4. 11   insufficient total
+  5. 547   insufficient total
+  6. 1291   insufficient total
+  7. 353431423   all 3 residues excluded
+  8. 1178251577   no possible B
+  9. 638974561051285567   works with 230 terms
+0 of 36 fixed choices work on all four inputs []
+1 of 84 fixed choices work on all four inputs [(1, 2, 9)]

@@ -1,0 +1,5 @@
+square bound 110668191 checked hand exclusions through 110905365
+transfer examples passed, including failure at 1155 x 1153
+first certificate after 7 divisors. Depth-five handoff 1949188550463 must stay in part 2
+exact small controls through 300001 {'abundant': 594, 'strict': 152, 'raised modulus': 140, 'pair': 12, 'ordinary modulus': 30, 'square': 2}
+arithmetic bounds passed
